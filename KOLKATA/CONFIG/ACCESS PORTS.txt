@@ -1,0 +1,39 @@
+int range f0/3-10
+switchport access vlan 10
+Mls qos trust cos
+switchport voice vlan 115
+
+int range f0/3-10
+switchport access vlan 20
+Mls qos trust cos
+switchport voice vlan 115
+
+int range f0/3-10
+switchport access vlan 30
+Mls qos trust cos
+switchport voice vlan 115
+
+int range f0/3-10
+switchport access vlan 40
+Mls qos trust cos
+switchport voice vlan 115
+
+int range f0/3-10
+switchport access vlan 50
+Mls qos trust cos
+switchport voice vlan 115
+
+int range f0/3-10
+switchport access vlan 60
+Mls qos trust cos
+switchport voice vlan 115
+
+int range f0/3-10
+switchport access vlan 70
+Mls qos trust cos
+switchport voice vlan 115
+
+int range f0/3-10
+switchport access vlan 80
+Mls qos trust cos
+switchport voice vlan 115

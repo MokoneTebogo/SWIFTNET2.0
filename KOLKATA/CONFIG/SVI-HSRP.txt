@@ -1,0 +1,163 @@
+SVI & HSRP MLS1
+
+int VLAN 10
+ip add 10.30.10.1 255.255.255.0
+standby version 2
+standby 10 ip 10.30.10.254
+standby 10 priority 110
+standby 10 preempt
+
+int VLAN 20
+ip add 10.30.20.1 255.255.255.0
+standby version 2
+standby 20 ip 10.30.20.254
+standby 20 priority 110
+standby 20 preempt
+
+int VLAN 30
+ip add 10.30.30.1 255.255.255.0
+standby version 2
+standby 30 ip 10.30.30.254
+standby 30 priority 110
+standby 30 preempt
+
+int VLAN 40
+ip add 10.30.40.1 255.255.255.0
+standby version 2
+standby 40 ip 10.30.40.254
+standby 40 priority 110
+standby 40 preempt
+
+int VLAN 50
+ip add 10.30.50.1 255.255.255.0
+standby version 2
+standby 50 ip 10.30.50.254
+standby 50 priority 110
+standby 50 preempt
+
+int VLAN 60
+ip add 10.30.60.1 255.255.255.0
+standby version 2
+standby 60 ip 10.30.60.254
+standby 60 priority 110
+standby 60 preempt
+
+int VLAN 70
+ip add 10.30.70.1 255.255.255.0
+standby version 2
+standby 70 ip 10.30.70.254
+standby 70 preempt
+
+int VLAN 80
+ip add 10.30.80.1 255.255.255.0
+standby version 2
+standby 80 ip 10.30.80.254
+standby 80 preempt
+
+int VLAN 90
+ip add 10.30.90.1 255.255.255.0
+standby version 2
+standby 90 ip 10.30.90.254
+standby 90 preempt
+
+int VLAN 100
+ip add 10.30.100.1 255.255.255.0
+standby version 2
+standby 100 ip 10.30.100.254
+standby 100 preempt
+
+int VLAN 115
+ip add 10.30.115.1 255.255.254.0
+ip helper-address 10.30.1.2
+ip helper-address 10.30.2.6
+standby version 2
+standby 115 ip 10.30.115.254
+standby 115 preempt
+
+int VLAN 130
+ip add 10.30.130.1 255.255.254.0
+standby version 2
+standby 130 ip 10.30.130.254
+standby 130 preempt
+
+SVI & HSRP MLS2
+
+int VLAN 10
+ip add 10.30.10.2 255.255.255.0
+standby version 2
+standby 10 ip 10.30.10.254
+standby 10 preempt
+
+int VLAN 20
+ip add 10.30.20.2 255.255.255.0
+standby version 2
+standby 20 ip 10.30.20.254
+standby 20 preempt
+
+int VLAN 30
+ip add 10.30.30.2 255.255.255.0
+standby version 2
+standby 30 ip 10.30.30.254
+standby 30 preempt
+
+int VLAN 40
+ip add 10.30.40.2 255.255.255.0
+standby version 2
+standby 40 ip 10.30.40.254
+standby 40 preempt
+
+int VLAN 50
+ip add 10.30.50.2 255.255.255.0
+standby version 2
+standby 50 ip 10.30.50.254
+standby 50 preempt
+
+int VLAN 60
+ip add 10.30.60.2 255.255.255.0
+standby version 2
+standby 60 ip 10.30.60.254
+standby 60 preempt
+
+int VLAN 70
+ip add 10.30.70.2 255.255.255.0
+standby version 2
+standby 70 ip 10.30.70.254
+standby 70 priority 110
+standby 70 preempt
+
+int VLAN 80
+ip add 10.30.80.2 255.255.255.0
+standby version 2
+standby 80 ip 10.30.80.254
+standby 80 priority 110
+standby 80 preempt
+
+int VLAN 90
+ip add 10.30.90.2 255.255.255.0
+standby version 2
+standby 90 ip 10.30.90.254
+standby 90 priority 110
+standby 90 preempt
+
+int VLAN 100
+ip add 10.30.100.2 255.255.255.0
+standby version 2
+standby 100 ip 10.30.100.254
+standby 100 priority 110
+standby 100 preempt
+
+int VLAN 115
+ip add 10.30.115.2 255.255.254.0
+ip helper-address 10.30.1.6
+ip helper-address 10.30.2.2
+standby version 2
+standby 115 ip 10.30.115.254
+standby 115 priority 110
+standby 115 preempt
+
+int VLAN 130
+ip add 10.30.130.2 255.255.254.0
+standby version 2
+standby 130 ip 10.30.130.254
+standby 130 priority 110
+standby 130 preempt

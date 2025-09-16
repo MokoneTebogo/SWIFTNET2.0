@@ -1,0 +1,95 @@
+Switch1
+__________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start
+
+Switch2
+___________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start
+
+Switch_3
+____________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start
+
+Switch_4
+____________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start
+
+Switch_5
+____________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start
+
+Switch_6
+____________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start
+
+Switch_7
+____________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start
+
+Switch_8
+____________________________________
+conf t
+int range f0/4-10
+switchport mode access
+switchport port-security
+switchport port-security aging time 3
+switchport port-security mac-address sticky
+switchport port-security violation shutdown
+end
+copy run start

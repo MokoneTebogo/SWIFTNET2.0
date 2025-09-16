@@ -1,0 +1,29 @@
+access-list 100 permit ip 10.10.0.0 0.0.255.255 200.5.5.0 0.0.0.3
+ip nat pool SWIFTNET2.0 206.200.100.1 206.200.100.2 netmask 255.255.255.252
+ip nat inside source list 100 pool SWIFTNET2.0 overload
+interface se0/0/0
+ip nat outside
+interface fa0/0
+ip nat inside
+interface fa0/1
+ip nat inside
+
+access-list 100 permit ip 10.30.0.0 0.0.255.255 200.5.5.0 0.0.0.3
+ip nat pool SWIFTNET2.0 206.200.100.1 206.200.100.2 netmask 255.255.255.252
+ip nat inside source list 100 pool SWIFTNET2.0 overload
+interface se0/0/0
+ip nat outside
+interface fa0/0
+ip nat inside
+interface fa0/1
+ip nat inside
+
+access-list 100 permit ip 10.40.0.0 0.0.255.255 200.5.5.0 0.0.0.3
+ip nat pool SWIFTNET2.0 206.200.100.1 206.200.100.2 netmask 255.255.255.252
+ip nat inside source list 100 pool SWIFTNET2.0 overload
+interface se0/0/0
+ip nat outside
+interface fa0/0
+ip nat inside
+interface fa0/1
+ip nat inside

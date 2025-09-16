@@ -1,0 +1,123 @@
+SVI & HSRP MLS1
+
+int VLAN 10
+ipv6 address 2001:1:10::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 20
+ipv6 address 2001:1:20::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 30
+ipv6 address 2001:1:30::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 40
+ipv6 address 2001:1:40::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 50
+ipv6 address 2001:1:50::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 60
+ipv6 address 2001:1:60::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 70
+ipv6 address 2001:1:70::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 80
+ipv6 address 2001:1:80::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 90
+ipv6 address 2001:1:90::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 100
+ipv6 address 2001:1:100::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 115
+ipv6 address 2001:1:115::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 130
+ipv6 address 2001:1:130::1/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+SVI & HSRP MLS2
+
+int VLAN 10
+ipv6 address 2001:1:10::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 20
+ipv6 address 2001:1:20::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 30
+ipv6 address 2001:1:30::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 40
+ipv6 address 2001:1:40::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 50
+ipv6 address 2001:1:50::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 60
+ipv6 address 2001:1:60::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 70
+ipv6 address 2001:1:70::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 80
+ipv6 address 2001:1:80::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 90
+ipv6 address 2001:1:90::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 100
+ipv6 address 2001:1:100::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 115
+ipv6 address 2001:1:115::2/64
+ipv6 enable
+ipv6 ospf 30 area 0
+
+int VLAN 130
+ipv6 address 2001:1:130::2/64
+ipv6 enable
+ipv6 ospf 30 area 0

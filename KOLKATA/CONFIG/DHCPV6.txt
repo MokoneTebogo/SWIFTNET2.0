@@ -1,0 +1,89 @@
+DHCPV6
+
+ipv6 dhcp pool Acc&Fin_POOL
+ address prefix 2001:1:10::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan10
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server Acc&Fin_POOL
+
+ipv6 dhcp pool ICTServ_POOL
+ address prefix 2001:1:20::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan20
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server ICTServ_POOL
+
+ipv6 dhcp pool HR_POOL
+ address prefix 2001:1:30::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan30
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server HR_POOL
+
+ipv6 dhcp pool ExcMan_POOL
+ address prefix 2001:1:40::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan40
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server ExcMan_POOL
+
+ipv6 dhcp pool Legal_POOL
+ address prefix 2001:1:50::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan50
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server Legal_POOL
+
+ipv6 dhcp pool Sal&Mark_POOL
+ address prefix 2001:1:60::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan60
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server ICTServ_POOL
+
+ipv6 dhcp pool Oper_POOL
+ address prefix 2001:1:70::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan70
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server Oper_POOL
+
+ipv6 dhcp pool Res&Dev_POOL
+ address prefix 2001:1:80::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan80
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server Res&Dev_POOL
+
+ipv6 dhcp pool Guest_POOL
+ address prefix 2001:1:90::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan90
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server Guest_POOL
+
+ipv6 dhcp pool Voice_POOL  
+ address prefix 2001:1:115::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan115
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server Voice_POOL
+
+ipv6 dhcp pool Wireless_POOL
+ address prefix 2001:1:130::/64
+ domain-name swiftnet.co.za
+ dns-server 2001:1:5::1
+interface Vlan130
+ ipv6 nd other-config-flag 
+ ipv6 dhcp server Wireless_POOL

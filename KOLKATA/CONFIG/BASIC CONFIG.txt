@@ -1,0 +1,32 @@
+BASIC CONFIG 
+
+enable secret SwiftNet
+line con 0
+pass SwiftNet2.0
+login
+line vty 0 4
+pass SwiftNet2.0
+login
+exec-timeout  0
+service password-encryption
+banner motd $Authorized access only! Violators will be procecuted!$
+
+ip domain-name swiftnet.co.za
+crypto key generate rsa general-keys modulus 2048
+username Admin privilege 15 secret K01kata_Admin
+ip ssh time-out 120
+ip ssh authentication-retries 3
+line vty 0 4
+transport input ssh
+password K01kata_Admin
+login local
+logging synchronous
+
+management@swiftnet.co.za
+executive@swiftnet.co.za
+information@swiftnet.co.za
+resources@swiftnet.co.za
+accounting@swiftnet.co.za
+research@swiftnet.co.za
+sales@swiftnet.co.za
+legal@swiftnet.co.za

@@ -1,0 +1,63 @@
+ROUTER 1
+
+Zone security INSIDE
+Zone security OUTSIDE
+
+Access-list 101 permit icmp 10.30.0.0 0.0.255.255 any
+Access-list 101 permit icmp 206.200.100.0 0.0.0.3 any
+Access-list 101 permit esp 10.30.0.0 0.0.255.255 10.10.0.0 255.255.0.0
+Access-list 101 permit ahp 10.30.0.0 0.0.255.255 10.10.0.0 255.255.0.0 
+Access-list 101 permit udp 10.30.0.0 0.0.255.255 10.10.0.0 255.255.0.0 eq isakmp
+
+Access-list 101 permit esp 10.30.0.0 0.0.255.255 10.40.0.0 255.255.0.0
+Access-list 101 permit ahp 10.30.0.0 0.0.255.255 10.40.0.0 255.255.0.0 
+Access-list 101 permit udp 10.30.0.0 0.0.255.255 10.40.0.0 255.255.0.0 eq isakmp
+
+Class-map type inspect INSIDE_CLASSMAP
+Match access-group name 101
+
+Policy-map type inspect INSIDE_POLICY
+Class type inspect INSIDE_CLASSMAP
+inspect
+
+Zone-pair security INSIDE-to-OUTSIDE source INSIDE destination OUTSIDE
+Service-policy type inspect INSIDE_POLICY
+
+Interface fa0/0
+ Zone-member security INSIDE
+Interface fa0/1
+ Zone-member security INSIDE
+Interface S0/0/0
+ Zone-member security OUTSIDE
+
+ROUTER 2
+
+Zone security INSIDE
+Zone security OUTSIDE
+
+Access-list 101 permit icmp 10.30.0.0 0.0.255.255 any
+Access-list 101 permit icmp 206.200.100.0 0.0.0.3 any
+Access-list 101 permit esp 10.30.0.0 0.0.255.255 10.10.0.0 255.255.0.0
+Access-list 101 permit ahp 10.30.0.0 0.0.255.255 10.10.0.0 255.255.0.0 
+Access-list 101 permit udp 10.30.0.0 0.0.255.255 10.10.0.0 255.255.0.0 eq isakmp
+
+Access-list 101 permit esp 10.30.0.0 0.0.255.255 10.40.0.0 255.255.0.0
+Access-list 101 permit ahp 10.30.0.0 0.0.255.255 10.40.0.0 255.255.0.0 
+Access-list 101 permit udp 10.30.0.0 0.0.255.255 10.40.0.0 255.255.0.0 eq isakmp
+
+Class-map type inspect INSIDE_CLASSMAP
+Match access-group name 101
+
+Policy-map type inspect INSIDE_POLICY
+Class type inspect INSIDE_CLASSMAP
+inspect
+
+Zone-pair security INSIDE-to-OUTSIDE source INSIDE destination OUTSIDE
+Service-policy type inspect INSIDE_POLICY
+
+Interface fa0/0
+ Zone-member security INSIDE
+Interface fa0/1
+ Zone-member security INSIDE
+Interface S0/0/0
+ Zone-member security OUTSIDE

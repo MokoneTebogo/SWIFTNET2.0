@@ -1,0 +1,89 @@
+VLAN
+
+VLAN 10
+name Accounting&Finance 
+VLAN 20 
+name ICT_Service
+VLAN 30
+name Human_Resources(HR)
+VLAN 40
+name Executive_Management
+VLAN 50
+name Legal
+VLAN 60
+name Sales&Marketing
+VLAN 70
+name Operations
+VLAN 80
+name Research&Development
+VLAN 90
+name Guest
+VLAN 100
+name Management
+VLAN 115
+name Voice
+VLAN 130
+name Wireless
+
+VTP
+
+vtp version 2
+vtp mode Server
+vtp domain Kolkata
+vtp password SwiftNet2.0
+
+vtp version 2
+vtp mode Client
+vtp domain Kolkata
+vtp password SwiftNet2.0
+
+TRUNKS
+
+int range g1/0/17-20
+shut
+channel-group 1 mode active
+no shut
+
+int po1
+switchport mode trunk
+switchport trunk native vlan 100
+switchport voice vlan 115
+
+int range g1/0/1-8
+switchport mode trunk
+switchport trunk native vlan 100
+switchport voice vlan 115
+
+en
+conf t
+int range g0/1-2 
+switchport mode trunk
+switchport trunk native vlan 100
+switchport voice vlan 115
+en
+conf t
+int range f0/23-24
+switchport mode trunk
+switchport trunk native vlan 100
+switchport voice vlan 115
+en
+conf t
+int range f0/21-22
+switchport mode trunk
+switchport trunk native vlan 100
+switchport voice vlan 115
+
+STP  
+spanning-tree vlan 10,20,30,40,50,60 root primary 
+spanning-tree vlan 70,80,90,100,115,130 root secondary 
+
+spanning-tree vlan 10,20,30,40,50,60 root secondary 
+spanning-tree vlan 70,80,90,100,115,130 root primary 
+
+en
+conf t
+int range fa0/1-2
+switchport mode trunk
+switchport trunk native vlan 100
+switchport nonegotiate
+copy run start
